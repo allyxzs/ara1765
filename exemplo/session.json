@@ -1,0 +1,24 @@
+{
+  "discipline": "pistol",
+  "position": "standing",
+  "distanceM": 25,
+  "groupMm": 64,
+  "shots": [
+    9,
+    10,
+    8,
+    9,
+    10,
+    9,
+    7,
+    9,
+    10,
+    8
+  ],
+  "safety": {
+    "eyeEar": true,
+    "backstop": true,
+    "rangeRules": true,
+    "unloadedCheck": true
+  }
+}
