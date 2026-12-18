@@ -1,0 +1,10 @@
+{
+  "name": "ara1765",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ARA 1765 Shooting Sports Notebook \u2014 target shooting positions, scoring and safety notebook",
+  "engines": {
+    "node": ">=22"
+  }
+}
